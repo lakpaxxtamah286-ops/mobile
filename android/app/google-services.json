@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "220786028961",
+    "project_id": "feri-11ccf",
+    "storage_bucket": "feri-11ccf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:220786028961:android:3897b1f8b26e7ebdb05be0",
+        "android_client_info": {
+          "package_name": "com.example.mobileapp.mobileapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgq7vV5EcxXaor3-5LhXIwPyVRFUWfLLw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
